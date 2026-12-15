@@ -1,0 +1,9 @@
+lava-tidal-v3
+Copyright 2026 cens0r3d
+
+This plugin is a Lavalink v3 port of 16Hackley/lava-tidal, which itself is based on
+topi314/LavaSrc (Apache License 2.0, https://github.com/topi314/LavaSrc).
+
+The OAuth client credentials used for the login-free app token are the public values
+shipped in EbbLabs/python-tidal (LGPL-3.0, https://github.com/EbbLabs/python-tidal) and
+can be overridden in application.yml.

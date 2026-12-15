@@ -1,0 +1,6 @@
+lib/
+out/
+out-test/
+testnode/
+*.jar
+*.log
